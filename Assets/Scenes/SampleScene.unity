@@ -141,15 +141,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -248.59871
+      value: -309.4
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 105
+      value: 98.1
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 189.21234
+      value: 186.3
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2017,7 +2017,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -60.947075
+      value: 13.2
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2025,7 +2025,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 186.73839
+      value: 185.8
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2076,6 +2076,7 @@ GameObject:
   - component: {fileID: 707844447}
   - component: {fileID: 707844446}
   - component: {fileID: 707844445}
+  - component: {fileID: 707844449}
   m_Layer: 0
   m_Name: Platform4 R
   m_TagString: Ground
@@ -2176,6 +2177,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 591148891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &707844449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707844444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec5475abf81587448bd05645eff34eb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoverObstacle
+  amplitude: 0.5
+  final_frequency: 0.5
+  _verticalMove: 0
 --- !u!1 &715471289
 GameObject:
   m_ObjectHideFlags: 0
@@ -2660,6 +2676,7 @@ GameObject:
   - component: {fileID: 1038912744}
   - component: {fileID: 1038912743}
   - component: {fileID: 1038912742}
+  - component: {fileID: 1038912746}
   m_Layer: 0
   m_Name: Platform4 L
   m_TagString: Ground
@@ -2760,6 +2777,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 591148891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1038912746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1038912741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec5475abf81587448bd05645eff34eb3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoverObstacle
+  amplitude: 0.5
+  final_frequency: 0.5
+  _verticalMove: 0
 --- !u!1001 &1110313430
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5195,11 +5227,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 119.59998
+      value: -20
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 173.20985
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 407572337165034003, guid: 44dd8a02b6b1b134f9682a43f6f0620d, type: 3}
       propertyPath: m_LocalRotation.w
